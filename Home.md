@@ -1,1 +1,1 @@
-Welcome to the Tourify wiki!
+[Backend Endpoints](https://github.com/JayGgit/Tourify/wiki/Backend-endpoints)
